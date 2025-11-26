@@ -1,0 +1,7 @@
+FundMeTest:testAddsFunderToArrayOfFunders() (gas: 102917)
+FundMeTest:testFundFailsWithoutEnoughEth() (gas: 25079)
+FundMeTest:testFundUpdatesFundedDataStructure() (gas: 102581)
+FundMeTest:testOnlyOwnerCanWithdraw() (gas: 102466)
+FundMeTest:testWithdrawFromMultipleFunders() (gas: 509041)
+FundMeTest:testWithdrawFromMultipleFundersCheaper() (gas: 508141)
+FundMeTest:testWithdrawWithASingleFunder() (gas: 92302)
